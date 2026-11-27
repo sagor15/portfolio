@@ -9,7 +9,7 @@ const About = () => {
 
                 <div class="avatar mt-8">
                     <div class="w-48  rounded-full ring ring-white ">
-                        <img src={profile} />
+                        <img src={profile} alt="Md Sagor Ahammed" />
                     </div>
                 </div>
                 <div className='mb-10'>

@@ -35,7 +35,7 @@ const Header = () => {
 
                     <div class="avatar mt-4">
                         <div class="w-40 m-auto rounded-full ring ring-white ring-offset-base-100 ring-offset-2">
-                            <img src={profile} />
+                            <img src={profile} alt="Md Sagor Ahammed" />
                         </div>
                     </div>
 

@@ -14,7 +14,7 @@ const Home = () => {
                         <h1 className='text-6xl font-bold text-center text-white opacity-100'>Md Sagor Ahammed</h1>
                         <h3 className='text-4xl shad mt-5 font-bold text-blue text-center text-white opacity-150'>Junior Web Developer</h3>
                     </div>
-                    <a class="btn mt-5 btn-active btn-primary opacity-100" href='https://drive.google.com/file/d/1NF7yjRqqWpk9nrrA1epzaPLo9PimRZUM/view?usp=sharing' target="_blank" rel="noreferrer">Download Resume</a>
+                    <a class="btn mt-5 btn-active btn-primary opacity-100" href='https://drive.google.com/file/d/1p1m8XXzCHLYM8b-jwz42CCeD9jfMM5-3/view?usp=sharing' target="_blank" rel="noreferrer">Download Resume</a>
                 </div>
            </div>
             
